@@ -35,8 +35,6 @@ public class Main {
         for (int i = 0; i < vrijednosti.length; i++) {
             double vrijednost = vrijednosti[i];
             vrijednostiCenti[i] = (int)(vrijednost * pretvarac);
-
-//            System.out.println(vrijednostiCenti[i]);
         }
 
         for (int i = 0; i < vrijednostiCenti.length; i++) {
@@ -48,7 +46,7 @@ public class Main {
             }
 
             // uzimanje ostatka
-            iznosCenti = iznosCenti % vrijednostiCenti[i];
+            iznosCenti %= vrijednostiCenti[i];
         }
 
     }
